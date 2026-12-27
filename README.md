@@ -1,42 +1,36 @@
-
-<h1 align="center">Hi, I’m Donte <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-
-
-I’m a developer advocate passionate about making technology accessible.
-
-I build developer tools, runnable examples, and learning experiences that help developers turn ideas into working applications. Through Developer Frontier, I explore AI concepts, developer tools, and modern AI workflows, with a focus on human-centered experiences.
-
-Previously at Zoom, I supported developers and built reference implementations across the Zoom Developer Platform.
-
-Happy Coding 🥳
-
- <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Computer+Science+Grad;Developer+Advocate;Always+learning+new+things&center=true&width=1200&height=120"></a>
-
-<p><img align="right" src="https://raw.githubusercontent.com/SubhadeepZilong/SubhadeepZilong/main/icons/animation_500_kxa883sd.gif" alt="SubhadeepZilong" /></p>
-
-
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30"> Connect with me
-<p align="left">
-<a href="https://twitter.com/zoomit_advocate" target="blank"><img align="center" src="https://raw.githubusercontent.com/SubhadeepZilong/SubhadeepZilong/main/icons/Social/twitter.svg" alt="zoomit_advocate" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/donte-small/" target="blank"><img align="center" src="https://raw.githubusercontent.com/SubhadeepZilong/SubhadeepZilong/main/icons/Social/linked-in-alt.svg" alt="donte.codes" height="30" width="40" /></a>
-
-<a href="https://www.instagram.com/donte.codes/" target="blank"><img align="center" src="https://raw.githubusercontent.com/SubhadeepZilong/SubhadeepZilong/main/icons/Social/instagram.svg" alt="donte.codes" height="30" width="40" /></a>
-
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SubhadeepZilong/SubhadeepZilong/main/icons/animation_500_kxa883sd.gif" alt="Developer illustration" width="200" />
 </p>
 
-##
+<h1 align="center">Hi, I’m Donte 👋🏾</h1>
 
-## Selected work
+<p align="center"><strong>Developer Advocate Engineer · AI Developer Tools · Developer Experience</strong></p>
 
-- [**Zoom Blueprint CLI**](https://github.com/zoom/zoom-blueprint-cli) — Template-driven CLI for automating app setup and Marketplace configuration.
-- [**Human-in-the-loop Workplace agent**](https://developers.zoom.us/blueprints/human-in-the-loop/) — Meeting intelligence, structured AI recommendations and human-approved actions. [Source](https://github.com/zoom/human-in-the-loop-workplace-agent-sample).
-- [**Agent Workspace**](https://github.com/just-zoomit/agent-workspace) — MDX-first developer learning studio with contextual exploration and remixable tutorials.
-- [**Claude Code + Canvas memory**](https://github.com/just-zoomit/zoom-canvas-second-brain) — Persistent project context across coding sessions with MCP.
-- [**Task Manager Codelab series**](https://just-zoomit.github.io/multi-feature-zoom-manifest-file/#0) — Eleven hands-on lessons spanning app manifests, OAuth, SDKs, webhooks and Team Chat.
-- [**MCP Python client**](https://github.com/just-zoomit/zoom-workplace-mcp-python) · [**Workplace chatbot tutorial**](https://github.com/just-zoomit/zoomworkplace-chatbot) · [**Digital Call Button**](https://github.com/just-zoomit/zoom-digital-call-button-sample) — Additional integration and real-time workflow examples.
+I’m a developer advocate passionate about making technology accessible. I build developer tools, runnable examples, and learning experiences that help developers turn ideas into working applications.
 
-[Portfolio — XCAAS](https://www.xcaas.dev/) · [The AI Ecosystem — blog](https://donte-blogs.hashnode.dev/) · [Developer Frontier — videos](https://www.youtube.com/@donte-ai/playlists)
+Previously at Zoom, I supported developers and built reference implementations across the Zoom Developer Platform. Through Developer Frontier, I explore AI concepts, developer tools, and modern AI workflows with a focus on human-centered experiences.
+
+<p align="center">
+  <a href="https://www.xcaas.dev/">Portfolio</a> ·
+  <a href="https://donte-blogs.hashnode.dev/">The AI Ecosystem</a> ·
+  <a href="https://www.youtube.com/@donte-ai/playlists">Developer Frontier</a> ·
+  <a href="https://www.linkedin.com/in/donte-small/">LinkedIn</a> ·
+  <a href="https://twitter.com/zoomit_advocate">X</a> ·
+  <a href="https://www.instagram.com/donte.codes/">Instagram</a>
+</p>
+
+## Projects & developer resources
+
+| Project | What it demonstrates |
+| --- | --- |
+| [Zoom Blueprint CLI](https://github.com/zoom/zoom-blueprint-cli) | Developer tooling · template-driven app setup and configuration |
+| [Human-in-the-loop Workplace agent](https://developers.zoom.us/blueprints/human-in-the-loop/) · [Source](https://github.com/zoom/human-in-the-loop-workplace-agent-sample) | Applied AI · real-time meeting context and human-approved actions |
+| [Agent Workspace](https://github.com/just-zoomit/agent-workspace) | Developer experience · MDX learning studio and remixable tutorials |
+| [Claude Code + Canvas memory](https://github.com/just-zoomit/zoom-canvas-second-brain) | Agent tooling · persistent context across coding sessions with MCP |
+| [Task Manager Codelab series](https://just-zoomit.github.io/multi-feature-zoom-manifest-file/#0) | Technical education · eleven lessons spanning OAuth, SDKs, webhooks and Team Chat |
+| [MCP Python client](https://github.com/just-zoomit/zoom-workplace-mcp-python) | AI integration · Python CLI and MCP tool use |
+| [Workplace chatbot tutorial](https://github.com/just-zoomit/zoomworkplace-chatbot) | Developer education · Node.js chatbot implementation |
+| [Digital Call Button](https://github.com/just-zoomit/zoom-digital-call-button-sample) | Real-time applications · WebSockets and Team Chat workflows |
 
 ## 🛠️ My Favourite Tools 
 
