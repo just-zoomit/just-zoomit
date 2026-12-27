@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SubhadeepZilong/SubhadeepZilong/main/icons/animation_500_kxa883sd.gif" alt="Developer illustration" width="200" />
+  <img src="https://raw.githubusercontent.com/SubhadeepZilong/SubhadeepZilong/main/icons/animation_500_kxa883sd.gif" alt="Developer illustration" width="560" />
 </p>
 
 <h1 align="center">Hi, I’m Donte 👋🏾</h1>
@@ -14,17 +14,15 @@ Previously at Zoom, I supported developers and built reference implementations a
   <a href="https://www.xcaas.dev/">Portfolio</a> ·
   <a href="https://donte-blogs.hashnode.dev/">The AI Ecosystem</a> ·
   <a href="https://www.youtube.com/@donte-ai/playlists">Developer Frontier</a> ·
-  <a href="https://www.linkedin.com/in/donte-small/">LinkedIn</a> ·
-  <a href="https://twitter.com/zoomit_advocate">X</a> ·
-  <a href="https://www.instagram.com/donte.codes/">Instagram</a>
+  <a href="https://twitter.com/zoomit_advocate">X</a>
 </p>
 
-## Projects & developer resources
+## Featured
 
 | Project | What it demonstrates |
 | --- | --- |
 | [Zoom Blueprint CLI](https://github.com/zoom/zoom-blueprint-cli) | Developer tooling · template-driven app setup and configuration |
-| [Human-in-the-loop Workplace agent](https://developers.zoom.us/blueprints/human-in-the-loop/) · [Source](https://github.com/zoom/human-in-the-loop-workplace-agent-sample) | Applied AI · real-time meeting context and human-approved actions |
+| [Human-in-the-loop Workplace agent](https://developers.zoom.us/blueprints/human-in-the-loop/) | Applied AI · real-time meeting context and human-approved actions |
 | [Agent Workspace](https://github.com/just-zoomit/agent-workspace) | Developer experience · MDX learning studio and remixable tutorials |
 | [Claude Code + Canvas memory](https://github.com/just-zoomit/zoom-canvas-second-brain) | Agent tooling · persistent context across coding sessions with MCP |
 | [Task Manager Codelab series](https://just-zoomit.github.io/multi-feature-zoom-manifest-file/#0) | Technical education · eleven lessons spanning OAuth, SDKs, webhooks and Team Chat |
