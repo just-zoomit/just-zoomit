@@ -14,7 +14,7 @@ Previously at Zoom, I supported developers and built reference implementations a
   <a href="https://www.xcaas.dev/">Portfolio</a> ·
   <a href="https://donte-blogs.hashnode.dev/">The AI Ecosystem</a> ·
   <a href="https://www.youtube.com/@donte-ai/playlists">Developer Frontier</a> ·
-  <a href="https://twitter.com/zoomit_advocate">X</a>
+  <a href="https://www.linkedin.com/in/donte-small/">LinkedIn</a>
 </p>
 
 ## Featured
